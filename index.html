@@ -1,0 +1,55 @@
+<HTML>
+    <head>
+        <title>20260407과제</title>
+    </head>
+    <style>
+        h1 { color:black; text-align:center; }
+        .p_back { text-align:center; box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px; color:black; padding-bottom:25px; padding-top:25px; background-color:skyblue; }
+        .p_back2 { font-size:20px; font-weight:bold; color:blue; }
+        ul li { float:left; width:175px; text-align:center; }
+        .id_title { width: 175px !important; padding-left: 0px !important; position: relative; }
+        /* Tooltip container */
+        .tooltip {
+        position: relative;
+        display: inline-block;
+        border-bottom: 1px dotted black; /* Add dots under the hoverable text */
+        cursor: pointer;
+        }
+
+        /* Tooltip text */
+        .tooltiptext {
+        visibility: hidden; /* Hidden by default */
+        position: absolute;
+        z-index: 1; /* Ensure tooltip is displayed above content */
+        width: 150px;
+        height: 100px;
+        border-radius: 5px;
+        background-color: gray;
+        padding: 5px 5px 5px 5px;
+        color:white;
+        box-sizing: gray;
+        box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+        }
+        .tooltip:hover .tooltiptext { visibility: visible; }
+        .id_title:hover .tooltiptext{ visibility: visible;}
+    </style>
+
+    <body>
+        <h1>로그인</h1>
+        <p class="p_back">
+            로그인하려면 &nbsp;아이디 &nbsp;패스워드를 &nbsp;넣으세요.<br>
+            <b><a href="https://www.syu.ac.kr" target="_blank">삼육대학교</a></b><br>
+        </p>
+        <ul style="width:350px; list-style: none; margin-left: auto; margin-right: auto; padding: 0; overflow: hidden;">
+            <li class="id_title" style="width: 175px !important;">아이디
+                <span class="tooltiptext" style="top:25px; left:12px;">아이디는 학번을 입력하세요.</span>
+            </li>
+            <li class="id_title" style="width: 175px !important;">패스워드
+                <span class="tooltiptext" style="top:25px; left:12px;">패스워드는 조합해서 입력하세요.</span>
+            </li>
+            <li style="width:175px;"><input type="text" name="userID" style="width: 130px;"></li>
+            <li style="width:175px;"><input type="text" name="password" style="width: 130px;"></li>
+        </ul>
+        <br>
+    </body>
+</HTML>
